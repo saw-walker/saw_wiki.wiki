@@ -73,18 +73,14 @@ class MQTT_Publisher():
         return
             
     def main(self):
-        print("[INFO] [{0}]: [MQTT_Publisher] - Starting".format(time.time()))
+        print("[INFO] [{0}]: [MQTT_Publisher] - Started Ok".format(time.time()))
         while True:
-            time.sleep(0.0001)
+            time.sleep(1)
             try:
                 # Do some logic
-                data = {
-                    "test": 'Hello, MQTT! This is a Json like message'
-                }
-                self.client.publish(self.topic, json.dumps(data))
 
                 data = "Hello, MQTT! This is a text like message"
-                self.client.publish(self.topi, data)
+                self.client.publish(self.topic, data)
                                
             except KeyboardInterrupt:
                 self.client.disconnect()
@@ -100,8 +96,9 @@ if __name__ == "__main__":
 
 ```python
 import paho.mqtt.client as mqtt
+import sys
 
-class msg():
+class MQTT_Subscriber():
     def __init__(self):
         self.setup_mqtt()
         self.main()
@@ -126,9 +123,43 @@ class msg():
         return
     
     def main(self):
-        self.client.loop_forever()
+        try: 
+            self.client.loop_forever()
+        except KeyboardInterrupt:
+            self.client.disconnect()
+            sys,exit(0)
+
 
 if __name__ == "__main__":
     mqttSub = MQTT_Subscriber()
-        
+```
+
+# Test the Example
+To test the above examples, open two terminals and do the following:
+
+1. In the first terminal run:
+
+```shell
+python publisher.py
+``` 
+
+You should see something like:
+
+```shell
+[INFO] [1709403425.99]: [MQTT_Publisher] - Started Ok
+```
+
+2. In the second terminal run:
+
+```shell
+python3 subscriber.py
+``` 
+
+You should see something like:
+
+```shell
+I received:  Hello, MQTT! This is a text like message
+I received:  Hello, MQTT! This is a text like message
+I received:  Hello, MQTT! This is a text like message
+I received:  Hello, MQTT! This is a text like message
 ```
