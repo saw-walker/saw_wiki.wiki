@@ -135,7 +135,7 @@ if __name__ == "__main__":
     mqttSub = MQTT_Subscriber()
 ```
 
-## Test the Example
+## 4. Test the Example
 
 To test the above examples, open two terminals and do the following:
 
