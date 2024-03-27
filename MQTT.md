@@ -4,7 +4,7 @@ This guide provides step-by-step instructions on how to install MQTT and necessa
 > [!NOTE]
 > The following instructions were tested in Rasperry Pi (Buster) and Ubuntu (>18.04) 
 
-##  1. Installing MQTT
+## 1. Installing MQTT
 
 MQTT (Message Queuing Telemetry Transport) is a lightweight messaging protocol commonly used in IoT (Internet of Things) applications. It is particularly useful to share data between programs running in Python 3 and Python 3. For example, you might want to run Google's mediapipe in python 3, but use the extracted markers in a Python 2 that uses other libraries that can only be used in Python 2.
 
@@ -30,25 +30,25 @@ sudo apt install mosquitto
 sudo apt install mosquitto-clients
 ```
 
-# # 2. Installing Python Libraries
+## 2. Installing Python Libraries
 
 We'll need the Paho MQTT client library for Python to interact with MQTT brokers. Here's how to install it for both Python 2 and Python 3:
 
-###  For Python 2:
+### For Python 2:
 ```shell
 sudo pip install paho-mqtt
 ```
 
-###  For Python 3:
+### For Python 3:
 ```shell
 sudo pip3 install paho-mqtt
 ```
 
-##  3. Example: MQTT Publishing and Subscribing
+## 3. Example: MQTT Publishing and Subscribing
 
 Below is an example of how to use Python to publish and subscribe to MQTT messages in an object-oriented manner.
 
-###  Publisher (publisher.py):
+### Publisher (publisher.py):
 
 ```python
 import paho.mqtt.client as mqtt
@@ -136,6 +136,7 @@ if __name__ == "__main__":
 ```
 
 ## Test the Example
+
 To test the above examples, open two terminals and do the following:
 
 1. In the first terminal run:
