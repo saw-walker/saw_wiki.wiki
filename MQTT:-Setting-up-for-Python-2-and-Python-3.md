@@ -28,6 +28,12 @@ sudo apt install mosquitto
 sudo apt install mosquitto-clients
 ```
 
+4. Check the status of Mosquitto:
+
+```shell
+sudo systemctl status mosquitto
+```
+
 # 2. Installing Python Libraries
 
 We'll need the Paho MQTT client library for Python to interact with MQTT brokers. Here's how to install it for both Python 2 and Python 3:
