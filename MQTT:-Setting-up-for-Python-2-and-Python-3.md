@@ -42,7 +42,7 @@ sudo pip install paho-mqtt
 sudo pip3 install paho-mqtt
 ```
 
-## 3. Example: MQTT Publishing and Subscribing
+# 3. Example: MQTT Publishing and Subscribing
 
 Below is an example of how to use Python to publish and subscribe to MQTT messages in an object-oriented manner.
 
