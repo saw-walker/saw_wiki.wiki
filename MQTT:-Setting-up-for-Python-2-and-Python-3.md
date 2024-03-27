@@ -1,13 +1,11 @@
-# Setting up MQTT and Python Libraries for Python 2 and Python 3
 This guide provides step-by-step instructions on how to install MQTT and necessary Python libraries for both Python 2 and Python 3, along with an example of how to use them to publish and subscribe to messages.
 
 > [!NOTE]
 > The following instructions were tested in Rasperry Pi (Buster) and Ubuntu (>18.04) 
 
-## 1. Installing MQTT
+# 1. Installing MQTT
 
 MQTT (Message Queuing Telemetry Transport) is a lightweight messaging protocol commonly used in IoT (Internet of Things) applications. It is particularly useful to share data between programs running in Python 3 and Python 3. For example, you might want to run Google's mediapipe in python 3, but use the extracted markers in a Python 2 that uses other libraries that can only be used in Python 2.
-
 
 
 To install MQTT on your system, you can use the Mosquitto MQTT broker. Follow these steps:
@@ -30,16 +28,16 @@ sudo apt install mosquitto
 sudo apt install mosquitto-clients
 ```
 
-## 2. Installing Python Libraries
+# 2. Installing Python Libraries
 
 We'll need the Paho MQTT client library for Python to interact with MQTT brokers. Here's how to install it for both Python 2 and Python 3:
 
-### For Python 2:
+## For Python 2:
 ```shell
 sudo pip install paho-mqtt
 ```
 
-### For Python 3:
+## For Python 3:
 ```shell
 sudo pip3 install paho-mqtt
 ```
@@ -48,7 +46,7 @@ sudo pip3 install paho-mqtt
 
 Below is an example of how to use Python to publish and subscribe to MQTT messages in an object-oriented manner.
 
-### Publisher (publisher.py):
+## Publisher (publisher.py):
 
 ```python
 import paho.mqtt.client as mqtt
@@ -93,7 +91,7 @@ if __name__ == "__main__":
     mqttPub = MQTT_Publisher()
 ```
 
-### Subscriber (subscriber.py):
+## Subscriber (subscriber.py):
 
 ```python
 import paho.mqtt.client as mqtt
@@ -135,7 +133,7 @@ if __name__ == "__main__":
     mqttSub = MQTT_Subscriber()
 ```
 
-## 4. Test the Example
+# 4. Test the Example
 
 To test the above examples, open two terminals and do the following:
 
