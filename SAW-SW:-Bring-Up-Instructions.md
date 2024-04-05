@@ -26,15 +26,37 @@ Using an external computer with Linux:
 # ROS Setup
 
 1. In the first terminal start roscore:
-`roscore`
+  
+    `roscore`
 
 2. Depending on you application you might want to launch different modules of the smart walker.
 
-* Full Launch: This will launch all the sensors and actuators of the smart walker, except for the camera.
+    * **Full Launch:** This will launch all the sensors and actuators of the smart walker, except for the camera.
 
-`roslaunch saw_sw_base full.launch` 
+      `ros-full` or 
 
-or 
+      `roslaunch saw_sw_base full.launch` 
 
-`ros-full`
+    * **Feedback Launch:** This will launch the main feedback outputs of the smart walker, i.e., lights, haptics, and speaker.
+
+      `ros-feedback` or 
+
+      `roslaunch saw_sw_base feedback_outputs.launch` 
+
+    * **Web Application:** This will launch a websocket server and the web application. This involves two parts:
+
+      First, the websocket server:
+
+      `ros-bridge` or 
+
+      `roslaunch rosbridge_server rosbridge_websocket.launch` 
+
+      Second, the web app:
+
+      ```bash
+      cd /home/pi/catkin_ws/src/saw_sw/saw_sw_web/interface
+      npm start
+      ```
+
+
 
