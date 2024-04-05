@@ -19,17 +19,17 @@ Using an external computer with Linux:
 3. Broadcast input to all the terminals using Alt + A.
 4. Establish SSH connection using: 
 
-`ssh pi@192.168.4.2   # Note that X is from the local IP address previously obtained `
+    `ssh pi@192.168.4.2   # Note that X is from the local IP address previously obtained `
 
 5. The password is 2023.
 
-# ROS Setup
+# Start ROS modules
 
 1. In the first terminal start roscore:
   
     `roscore`
 
-2. Depending on you application you might want to launch different modules of the smart walker.
+2. Depending on your application you might want to launch different modules of the smart walker.
 
     * **Full Launch:** This will launch all the sensors and actuators of the smart walker, except for the camera.
 
@@ -57,6 +57,10 @@ Using an external computer with Linux:
       cd /home/pi/catkin_ws/src/saw_sw/saw_sw_web/interface
       npm start
       ```
+
+    * **Single Node:** You can also run single nodes with specific behaviors or programs. For instance, a ros node that asks for user preferences regarding the feedback channels can be executed as follows:
+
+      `rosrun saw_sw_behaviors sofia_preferences_setup.py`
 
 
 
