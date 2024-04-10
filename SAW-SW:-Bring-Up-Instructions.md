@@ -54,9 +54,15 @@ Using an external computer with Linux:
       Second, the web app:
 
       ```bash
+      run-web
+      ```
+
+      Alternatively, you can do it by running the following commands:
+
+      ```bash
       cd /home/pi/catkin_ws/src/saw_sw/saw_sw_web/interface
       npm start
-      ```
+      ```       
 
     * **Single Node:** You can also run single nodes with specific behaviors or programs. For instance, a ros node that asks for user preferences regarding the feedback channels can be executed as follows:
 
