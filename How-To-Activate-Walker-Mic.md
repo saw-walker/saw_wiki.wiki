@@ -27,7 +27,7 @@ $ catkin_make
 $ cd ~/catkin_ws/src  
 $ git clone -b python2 https://github.com/AtsushiSakai/rosbag_to_csv.git  
 $ cd ~/catkin_ws && rosdep install -r --ignore-src --from-paths src
-%$ catkin_make
+//%%$ catkin_make
 ```
 
 ## Steps
