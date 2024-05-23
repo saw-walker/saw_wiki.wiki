@@ -36,8 +36,10 @@ $ catkin_make
    ```bash
    ~catkin_ws/src/saw_sw/saw_sw_base/scripts
    ```
-   
-   Tip: make sure your bag is in a folder and not your home directory. This will help you keep the output CSVs organised.
+   Then run the following command at the Rasberry PI terminal to activate Chat GPT:
+   ```bash
+   python3 gpt_node.py
+   ```
 
 4. **Select Topics**: Choose the topics you want to save in CSV files.
 
