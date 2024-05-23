@@ -30,7 +30,7 @@ $ cd ~/catkin_ws && rosdep install -r --ignore-src --from-paths src
 $ catkin_make
 ```
 
-#### Steps
+# Steps
 1. **Launch ROS Master:** Before converting data, make sure the ROS Master is running. If not, start it using the following command at the Raspberry Pi terminal:
 
    ```bash
