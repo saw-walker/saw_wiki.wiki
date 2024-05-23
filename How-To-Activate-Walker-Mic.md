@@ -41,7 +41,10 @@ $ catkin_make
    python3 gpt_node.py
    ```
 
-4. **Select Topics**: Choose the topics you want to save in CSV files.
+4. **Activate Speaker**: Activate the speaker, launching the following command at Rasberry PI terminal:
+   ```bash
+   rosrun saw_sw_base speaker_node2.py
+   ```
 
 5. **Wait for Conversion**: A message "Converting..." will be displayed in the terminal. Wait until the conversion finishes.
 
