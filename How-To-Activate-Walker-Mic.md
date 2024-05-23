@@ -31,9 +31,9 @@ $ catkin_make
 # Steps
 1. **Launch ROS Master:** Before converting data, make sure the ROS Master is running. If not, start it using the following command at the Raspberry Pi terminal:
 
-   ```bash
+   `bash
    roscore
-   ```
+   `
 
 2. **Full Launch**: This will launch all the sensors and actuators of the smart walker, except for the camera. This can be done by running the following command at the Raspberry Pi terminal:
    ```bash
