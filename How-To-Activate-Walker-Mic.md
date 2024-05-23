@@ -32,18 +32,19 @@ $ catkin_make
    ros-full
    ```
 
-3. **Activate Chat GPT**: Navigate to the specified directory at the Raspberry Pi terminal:
+
+3. **Activate Speaker**: Activate the speaker, launching the following command at Rasberry PI terminal:
+   ```bash
+   rosrun saw_sw_base speaker_node2.py
+   ```
+
+4. **Activate Chat GPT**: Navigate to the specified directory at the Raspberry Pi terminal:
    ```bash
    ~catkin_ws/src/saw_sw/saw_sw_base/scripts
    ```
    Then run the following command to activate Chat GPT:
    ```bash
    python3 gpt_node.py
-   ```
-
-4. **Activate Speaker**: Activate the speaker, launching the following command at Rasberry PI terminal:
-   ```bash
-   rosrun saw_sw_base speaker_node2.py
    ```
 
 5. **Wait for Conversion**: A message "Converting..." will be displayed in the terminal. Wait until the conversion finishes.
