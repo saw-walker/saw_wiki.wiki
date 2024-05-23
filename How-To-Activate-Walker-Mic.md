@@ -8,16 +8,7 @@ In this case, the Raspberry Pi is connected to ChatGPT to communicate and answer
  
 ## Installation
 
-First, clone and compile the package responsible for converting bags to CSVs. Avoid converting bags inside the SW raspberrypi, please use your Ubuntu machine to do so. Depending on your python version, open a terminal and follow the next steps:
-
-### Python3
-
-```bash
-$ cd ~/catkin_ws/src  
-$ git clone https://github.com/AtsushiSakai/rosbag_to_csv.git  
-$ cd ~/catkin_ws && rosdep install -r --ignore-src --from-paths src
-$ catkin_make
-```
+...
 
 
 # Steps
