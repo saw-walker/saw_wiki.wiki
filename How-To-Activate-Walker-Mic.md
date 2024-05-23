@@ -35,12 +35,15 @@ $ catkin_make
    roscore
    ```
 
-2. **Full Launch**: This will launch all the sensors and actuators of the smart walker, except for the camera. This can be done by running the following command at the Raspberry Pi terminal:
+2. **Full Launch**: This will launch all the sensors and actuators of the smart walker, except for the camera. This can be done by running the following command at the cc:
    ```bash
    ros-full
    ```
 
-3. **Select Bag File(s)**: Use the GUI to select one or multiple bag files you want to convert.
+3. **Activate Chat GPT**: Navigate to the following address at the Raspberry Pi terminal:
+   ```bash
+   ~catkin_ws/src/saw_sw/saw_sw_base/scripts
+   ```
    
    Tip: make sure your bag is in a folder and not your home directory. This will help you keep the output CSVs organised.
 
