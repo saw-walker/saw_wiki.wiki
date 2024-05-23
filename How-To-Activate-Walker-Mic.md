@@ -47,8 +47,11 @@ $ catkin_make
    python3 gpt_node.py
    ```
 
-5. **Wait for Conversion**: A message "Converting..." will be displayed in the terminal. Wait until the conversion finishes.
-
-6. **Finish Conversion**: When the conversion is complete, you'll see a message indicating it.
-
-7. **Locate CSV Files**: The CSV files are generated successfully in the bag directory. The filename format is `(bag_file_name)_(each_selected_topic_name).csv`.
+5. **Activate Microphone**: Navigate to the specified directory at the Raspberry Pi terminal:
+   ```bash
+   ~catkin_ws/src/speaker_test/scripts
+   ```
+   Then run the following command to activate Chat GPT:
+   ```bash
+   python3 mic3.py
+   ```
