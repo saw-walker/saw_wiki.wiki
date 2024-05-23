@@ -12,8 +12,6 @@ First, clone and compile the package responsible for converting bags to CSVs. Av
 
 ### Python3
 
-`rosbag_to_csv` is a GUI tool that allows you to convert topics from one or multiple ROS bag files to CSV format.
-
 ```bash
 $ cd ~/catkin_ws/src  
 $ git clone https://github.com/AtsushiSakai/rosbag_to_csv.git  
@@ -38,9 +36,9 @@ $ catkin_make
    ```
 
 2. **Full Launch**: This will launch all the sensors and actuators of the smart walker, except for the camera. This can be done by running the following command at the Raspberry Pi terminal:
-   ```bash
+   ``bash
    ros-full
-   ```
+   ``
 
 3. **Select Bag File(s)**: Use the GUI to select one or multiple bag files you want to convert.
    
