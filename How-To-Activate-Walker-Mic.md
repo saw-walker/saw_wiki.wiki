@@ -40,7 +40,7 @@ $ catkin_make
    ros-full
    ```
 
-3. **Activate Chat GPT**: Navigate to the following address at the Raspberry Pi terminal:
+3. **Activate Chat GPT**: Navigate to the specified directory at the Raspberry Pi terminal:
    ```bash
    ~catkin_ws/src/saw_sw/saw_sw_base/scripts
    ```
