@@ -1,10 +1,8 @@
-First, connect the microphone USB....
-
-
 # Activating the Walker Mic
 
-## Introduction
+Initially, make sure the USB microphone is connected to the Raspberry Pi.
 
+## Introduction
 `rosbag_to_csv` is a GUI tool that allows you to convert topics from one or multiple ROS bag files to CSV format.
 
 ## Installation
