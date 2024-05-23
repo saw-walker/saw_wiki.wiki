@@ -37,9 +37,9 @@ $ catkin_make
    roscore
    ```
 
-2. **Start the Node**: Run the following command to start the conversion node:
+2. **Full Launch**: This will launch all the sensors and actuators of the smart walker, except for the camera.
    ```bash
-   rosrun rosbag_to_csv rosbag_to_csv.py
+   ros-full
    ```
 
 3. **Select Bag File(s)**: Use the GUI to select one or multiple bag files you want to convert.
