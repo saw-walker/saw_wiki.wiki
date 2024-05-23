@@ -36,7 +36,7 @@ $ catkin_make
    ```bash
    ~catkin_ws/src/saw_sw/saw_sw_base/scripts
    ```
-   Then run the following command at the Rasberry PI terminal to activate Chat GPT:
+   Then run the following command to activate Chat GPT:
    ```bash
    python3 gpt_node.py
    ```
