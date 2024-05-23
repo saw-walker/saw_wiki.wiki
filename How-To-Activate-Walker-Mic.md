@@ -1,7 +1,7 @@
 First, connect the microphone USB....
 
 
-# Converting ROS Bag to CSV using rosbag_to_csv
+# Activating the Walker Mic
 
 ## Introduction
 
