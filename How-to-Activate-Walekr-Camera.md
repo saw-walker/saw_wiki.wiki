@@ -34,11 +34,13 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    ```
   Then, open the file and find the converted file in your PC home file.
 
-6.  **Display the Camera in Rviz**: To show the Camera and Landmark in Rviz, open the following  command in your PC terminal:
+6.  **Display the Camera in Rviz**: To display the Camera and Landmark in Rviz, open your PC terminal and run the following command:
 
    ```bash
    rviz
    ```
 
-Then, navigate to **Add** and add **Image** in **Compressed** and press **OK**. Then, repeat this scenario for the **Image** in **annotaded_image** mode to show the camera in the compressed and landmark modes.  
+Then, navigate to **Add** and add **Image** with the type set to **Compressed** and press **OK**. Repeat this process for **Image**, but set the type to **annotated_image** to display the camera in both compressed and landmark modes.
+
+
 
