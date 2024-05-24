@@ -16,9 +16,9 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    ```
 
 
-3. **Activate Speaker**: Activate the speaker, launching the following command at Rasberry PI terminal:
+3. **Display Landmarks**: Launch the following command at Rasberry Pi terminal:
    ```bash
-   rosrun saw_sw_base speaker_node2.py
+   rostopic echo /user_landmarks
    ```
 
 4. **Activate Chat GPT**: Navigate to the specified directory at the Raspberry Pi terminal:
