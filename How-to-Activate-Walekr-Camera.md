@@ -10,9 +10,9 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    roscore
    ```
 
-2. **Full Launch**: This will launch all the sensors and actuators of the smart walker, except for the camera. This can be done by running the following command at the Raspberry Pi terminal:
+2. **Camera Launch**: This will activate camera. This can be done by running the following command at the Raspberry Pi terminal:
    ```bash
-   ros-full
+   ros-cam
    ```
 
 
