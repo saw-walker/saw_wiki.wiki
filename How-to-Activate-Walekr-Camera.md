@@ -21,17 +21,15 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    rostopic echo /user_landmarks
    ```
 
-4. **Record LAndmark Data**: Launch the following command at the Rasberry Pi terminal, writing your filename instead of "TestFile": 
+4. **Record Landmark Data**: Launch the following command at the Rasberry Pi terminal, writing your filename instead of "TestFile": 
 
    ```bash
    record_nocam -o TestFile.bag
    ```
 
-5. **Activate Microphone**: Navigate to the specified directory at the Raspberry Pi terminal:
+5. **Convert the bag file to CSV file**: Launch the following command at your PC terminal: 
+
    ```bash
-   ~catkin_ws/src/speaker_test/scripts
+  rosrun rosbag_to_csv rosbag_to_csv.py
    ```
-   Then run the following command to activate Chat GPT:
-   ```bash
-   python3 mic3.py
-   ```
+  Then, open the file and find the converted file in the your PC home file.
