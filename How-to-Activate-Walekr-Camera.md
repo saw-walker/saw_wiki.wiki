@@ -10,18 +10,18 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    roscore
    ```
 
-2. **Camera Launch**: This will activate camera. This can be done by running the following command at the Raspberry Pi terminal:
+2. **Camera Launch**: Activate the camera by running the following command on the Raspberry Pi terminal:
    ```bash
    ros-cam
    ```
 
 
-3. **Display Landmarks**: Launch the following command at the Rasberry Pi terminal:
+3. **Display Landmarks**: Launch the following command on the Raspberry Pi terminal to display landmarks:
    ```bash
    rostopic echo /user_landmarks
    ```
 
-4. **Record Landmark Data**: Launch the following command at the Rasberry Pi terminal, writing your filename instead of "TestFile": 
+4. **Record Landmark Data**: Record the landmark data by running the following command on the Raspberry Pi terminal, replacing "TestFile" with your desired filename:
 
    ```bash
    record_nocam -o TestFile.bag
@@ -32,9 +32,10 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    ```bash
    rosrun rosbag_to_csv rosbag_to_csv.py
    ```
-  Then, open the file and find the converted file in your PC home file.
+  Then, open the file to find the converted CSV file in your PC home directory.
 
-6.  **Display the Camera in Rviz**: To display the Camera and Landmark in Rviz, open your PC terminal and run the following command:
+
+6.  **Display the Camera in Rviz**: To display the Camera and Landmarks in Rviz, open your PC terminal and run the following command:
 
    ```bash
    rviz
