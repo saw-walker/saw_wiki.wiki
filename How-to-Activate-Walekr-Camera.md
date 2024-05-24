@@ -42,5 +42,6 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
 
 Then, navigate to **Add** and add **Image** with the type set to **Compressed** and press **OK**. Repeat this process for **Image**, but set the type to **annotated_image** to display the camera in both compressed and landmark modes.
 
+7. **Stop using Rviz**: Since Rviz activates the camera and uses most of the bandwidth, and we only need the landmarks, it is recommended to stop using Rviz and only use it for testing purposes.
 
 
