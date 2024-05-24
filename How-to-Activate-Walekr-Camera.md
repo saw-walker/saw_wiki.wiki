@@ -16,18 +16,15 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    ```
 
 
-3. **Display Landmarks**: Launch the following command at Rasberry Pi terminal:
+3. **Display Landmarks**: Launch the following command at the Rasberry Pi terminal:
    ```bash
    rostopic echo /user_landmarks
    ```
 
-4. **Activate Chat GPT**: Navigate to the specified directory at the Raspberry Pi terminal:
+4. **Record LAndmark Data**: Launch the following command at the Rasberry Pi terminal, writing your filename instead of "TestFile": 
+
    ```bash
-   ~catkin_ws/src/saw_sw/saw_sw_base/scripts
-   ```
-   Then run the following command to activate Chat GPT:
-   ```bash
-   python3 gpt_node.py
+   record_nocam -o TestFile.bag
    ```
 
 5. **Activate Microphone**: Navigate to the specified directory at the Raspberry Pi terminal:
