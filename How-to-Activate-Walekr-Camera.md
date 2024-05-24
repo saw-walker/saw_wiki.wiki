@@ -27,7 +27,7 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    record_nocam -o TestFile.bag
    ```
 
-5. **Convert the bag file to CSV file**: Launch the following command at your PC terminal: 
+5. **Convert the bag file to CSV file**: Launch the following command at your PC terminal (Not Rasberry Pi terminal): 
 
    ```bash
    rosrun rosbag_to_csv rosbag_to_csv.py
