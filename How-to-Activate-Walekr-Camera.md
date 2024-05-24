@@ -30,6 +30,6 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
 5. **Convert the bag file to CSV file**: Launch the following command at your PC terminal: 
 
    ```bash
-  rosrun rosbag_to_csv rosbag_to_csv.py
+   rosrun rosbag_to_csv rosbag_to_csv.py
    ```
-  Then, open the file and find the converted file in the your PC home file.
+  Then, open the file and find the converted file in your PC home file.
