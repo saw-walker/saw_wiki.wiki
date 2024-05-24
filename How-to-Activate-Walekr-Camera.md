@@ -33,3 +33,12 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    rosrun rosbag_to_csv rosbag_to_csv.py
    ```
   Then, open the file and find the converted file in your PC home file.
+
+6.  **Display the Camera in Rviz**: To show the Camera and Landmark in Rviz, open the following  command in your PC terminal:
+
+   ```bash
+   rviz
+   ```
+
+Then, navigate to **Add** and add **Image** in **Compressed** and press **OK**. Then, repeat this scenario for the **Image** in **annotaded_image** mode to show the camera in the compressed and landmark modes.  
+
