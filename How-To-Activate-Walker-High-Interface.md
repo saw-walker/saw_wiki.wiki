@@ -1,3 +1,5 @@
+At this interface level, the walker begins to interact with the user, offering feedback on their daily living activities. 
+
 # Start ROS modules
 
 1. In the first terminal start roscore:
