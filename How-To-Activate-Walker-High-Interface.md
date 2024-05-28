@@ -1,1 +1,44 @@
-Start
+# Start ROS modules
+
+1. In the first terminal start roscore:
+  
+    `roscore`
+
+2. Depending on your application you might want to launch different modules of the smart walker.
+
+    * **Full Launch:** This will launch all the sensors and actuators of the smart walker, except for the camera.
+
+      `ros-full` or 
+
+      `roslaunch saw_sw_base full.launch` 
+
+    * **Feedback Launch:** This will launch the main feedback outputs of the smart walker, i.e., lights, haptics, and speaker.
+
+      `ros-feedback` or 
+
+      `roslaunch saw_sw_base feedback_outputs.launch` 
+
+    * **Web Application:** This will launch a websocket server and the web application. This involves two parts:
+
+      First, the websocket server:
+
+      `ros-bridge` or 
+
+      `roslaunch rosbridge_server rosbridge_websocket.launch` 
+
+      Second, the web app:
+
+      ```bash
+      run-web
+      ```
+
+      Alternatively, you can do it by running the following commands:
+
+      ```bash
+      cd /home/pi/catkin_ws/src/saw_sw/saw_sw_web/interface
+      npm start
+      ```       
+
+    * **Single Node:** You can also run single nodes with specific behaviors or programs. For instance, a ros node that asks for user preferences regarding the feedback channels can be executed as follows:
+
+      `rosrun saw_sw_behaviors sofia_preferences_setup.py`
