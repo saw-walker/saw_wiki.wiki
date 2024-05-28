@@ -43,4 +43,4 @@ At this interface level, the walker begins to interact with the user, offering f
 
     * **Single Node:** You can also run single nodes with specific behaviors or programs. For instance, a ros node that asks for user preferences regarding the feedback channels can be executed as follows:
 
-      `rosrun saw_sw_behaviors sofia_preferences_setup.py`
+      `rosrun saw_sw_behaviors adl_study.py`
