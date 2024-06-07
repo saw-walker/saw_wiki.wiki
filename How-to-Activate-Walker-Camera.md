@@ -10,7 +10,7 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    roscore
    ```
 
-2. **Camera Launch**: Activate the camera by running the following command on the Raspberry Pi terminal:
+1. **Camera Launch**: Activate the camera by running the following command on the Raspberry Pi terminal:
    ```bash
    ros-cam
    ```
@@ -19,7 +19,8 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    ```bash
    ros-full-cam
    ```
-   This final command will activate all the sensors and the camera, including the posture tracking modules.
+
+   This second command will activate all the sensors and the camera, including the posture-tracking modules.
 
 
 
