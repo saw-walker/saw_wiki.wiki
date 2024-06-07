@@ -14,6 +14,13 @@ Initially, make sure the camera USB is connected to the Raspberry Pi.
    ```bash
    ros-cam
    ```
+   or, 
+
+   ```bash
+   ros-full-cam
+   ```
+   This final command will activate all the sensors and the camera, including the posture tracking modules.
+
 
 
 3. **Display Landmarks**: Launch the following command on the Raspberry Pi terminal to display landmarks:
