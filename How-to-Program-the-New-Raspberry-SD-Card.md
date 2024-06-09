@@ -26,6 +26,10 @@ sudo nano /etc/hosts
 ```bash
 htop
 ```
+and using the following code:
+```bash
+sudo nano /etc/dphys-swapfil
+```
 
 
 
