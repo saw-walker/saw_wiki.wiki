@@ -36,7 +36,7 @@
      ```bash
      htop
      ```
-   - To increase the swap memory to 2048MB (note: it’s better to use 2048 rather than 2024 for standardization), open the swap file configuration:
+   - To increase the swap memory to 2048MB, open the swap file configuration:
      ```bash
      sudo nano /etc/dphys-swapfile
      ```
