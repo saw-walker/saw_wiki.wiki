@@ -22,6 +22,10 @@ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```bash
 sudo nano /etc/hosts
 ```
+3.3. Modify Memory by using the following command in Raspberry PI Terminals:
+```bash
+htop
+```
 
 
 
