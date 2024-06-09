@@ -18,7 +18,7 @@
 3. **Configure the New SD Card:**
 
    3.1. **Remove Unnecessary Wi-Fi Networks:**
-   - Open the `wpa_supplicant.conf` file:
+   - Open the `wpa_supplicant.conf` file in the Raspberry Pi Terminal:
      ```bash
      sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
      ```
