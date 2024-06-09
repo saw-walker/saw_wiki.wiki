@@ -9,6 +9,9 @@ Then, launch the following code in your terminal to create an image of the SD ca
    sudo dd if=/dev/sdb of=./saw_sw_backup.img status=progress bs=0.4M
    ```
 
-Then, 
+2. **Flash the Image File:**
+Once the image file is ready, plug in the new SD card and use the "balenaEtcher" software to flash it on the New SD card. 
+
+3. **Config the New SD Card:** 
 
 
