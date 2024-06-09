@@ -34,7 +34,10 @@ followed by the following command:
 ```bash
 sudo /etc/init.d/dphys-swapfile stop
 ```
-
+Then, followed by:
+```bash
+sudo /etc/init.d/dphys-swapfile start
+```
 
 
 
