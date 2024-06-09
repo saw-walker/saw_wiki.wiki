@@ -26,9 +26,9 @@ sudo nano /etc/hosts
 ```bash
 htop
 ```
-and using the following code:
+and using the following code to increase the Swap Memory to 2024:
 ```bash
-sudo nano /etc/dphys-swapfil
+sudo nano /etc/dphys-swapfile
 ```
 
 
