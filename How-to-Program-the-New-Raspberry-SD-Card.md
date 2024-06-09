@@ -18,7 +18,7 @@ Once the image file is ready, plug in the new SD card and use the "balenaEtcher"
 ```bash
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
-3.2. Remove unnecessary device IP using the following code in both Raspberry PI and PErsonal Laptopn Terminals:
+3.2. Remove unnecessary device IP using the following code in both Raspberry PI and Personal Laptopn Terminals:
 ```bash
 sudo nano /etc/hosts
 ```
