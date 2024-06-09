@@ -1,6 +1,6 @@
 # Steps
 
-1. **Make an Image from the SD card of the old Raspberry PI (Old Walker):** plug the old SD card and launch the following code in your personal laptop terminal to see the what is the name of USB, e.g. sda, sdb, etc.:
+1. **Make an Image from the SD card of the old Raspberry PI (Old Walker):** Plug the old SD card and launch the following code in your personal laptop terminal to see the what is name of the USB, e.g., sda, sdb, etc.:
    ```bash
    lsblk
    ``` 
@@ -13,4 +13,4 @@ Then, launch the following code in your terminal to create an image of the SD ca
 2. ** Flash the Image File:**
 Once the image file is ready, plug in the new SD card and use the "balenaEtcher" software to flash it on the New SD card. 
 
-3. ** config the New SD Card:**
+3. ** Config the New SD Card:**
