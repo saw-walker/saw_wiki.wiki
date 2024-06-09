@@ -30,6 +30,10 @@ and using the following code to increase the Swap Memory to 2024:
 ```bash
 sudo nano /etc/dphys-swapfile
 ```
+followed by the following command:
+```bash
+sudo /etc/init.d/dphys-swapfile stop
+```
 
 
 
