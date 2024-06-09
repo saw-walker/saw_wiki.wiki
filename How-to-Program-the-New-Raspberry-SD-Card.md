@@ -14,10 +14,16 @@ Once the image file is ready, plug in the new SD card and use the "balenaEtcher"
 
 3. **Config the New SD Card:** 
 
-3.1: Remove the unnecessary Wi-Fi Network, using the following code:
+3.1. Remove the unnecessary Wi-Fi Network using the following code:
 ```bash
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
+3.2. Remove unnecessary device IP, using the following code:
+```bash
+sudo nano /etc/hosts
+```
+
+
 
 
 
