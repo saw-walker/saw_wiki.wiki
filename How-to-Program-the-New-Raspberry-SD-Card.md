@@ -1,5 +1,3 @@
-Your instructions are mostly correct, but there are a few areas where clarification and slight modifications might improve the accuracy and readability. Here’s the revised version:
-
 # Steps
 
 1. **Make an Image from the SD Card of the Old Raspberry Pi (Old Walker):**
@@ -49,7 +47,7 @@ Your instructions are mostly correct, but there are a few areas where clarificat
      sudo /etc/init.d/dphys-swapfile start
      ```
 
-These modifications ensure clarity and correctness in the steps.
+
 
 
 
