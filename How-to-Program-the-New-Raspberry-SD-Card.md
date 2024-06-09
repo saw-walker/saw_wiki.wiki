@@ -11,6 +11,4 @@ Then, launch the following code in your terminal to create an image of the SD ca
    ```
 
 2. ** Flash the Image File:**
-Once the image file is ready, plug in the new SD card and use the "balenaEtcher" software to flash it on the New SD card. 
 
-3. ** Config the New SD Card:**
