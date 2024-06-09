@@ -5,7 +5,6 @@
    lsblk
    ``` 
 Then, launch the following code in your terminal to create an image of the SD card (sdb should be made sure to be true, and "saw_sw_backup" is the name of the image and can be modified.)
-
    ```bash
    sudo dd if=/dev/sdb of=./saw_sw_backup.img status=progress bs=0.4M
    ```
