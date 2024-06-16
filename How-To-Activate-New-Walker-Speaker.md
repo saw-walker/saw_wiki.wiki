@@ -40,9 +40,9 @@ Then, play a sound by launching the following code in the Raspberry PI Terminal:
    ``` 
 3. **Noise Test**: Navigate to the following address:
 
-   ```bash
-  "cd catkin_ws/src/saw_sw_/saw_s_base/scripts/utils"
-   ``` 
+   
+  `cd catkin_ws/src/saw_sw_/saw_s_base/scripts/utils`
+   
 
 Then, launch the following code:
 
