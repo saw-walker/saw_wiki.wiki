@@ -18,7 +18,7 @@ Then, Navigate to 'System Options', select 'S2 Audio', and select 'USB Audio'.
 
 3. **Activate Chat GPT**:
    ```bash
-   python3 catkin_sw/src/saw_sw_base/scripts/gpt_node.py
+   python3 catkin_ws/src/saw_sw_base/scripts/gpt_node.py
    ```
 
 4. **Activate Mic**:
