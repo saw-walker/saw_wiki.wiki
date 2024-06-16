@@ -42,7 +42,7 @@ Then, play a sound by launching the following code in the Raspberry PI Terminal:
 
 
    ```bash
-   cd
+   cd  catkin_ws
    ```
 
    
