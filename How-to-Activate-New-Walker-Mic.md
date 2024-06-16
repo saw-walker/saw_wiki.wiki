@@ -24,7 +24,7 @@ Then, Navigate to 'System Options', select 'S2 Audio', and select 'USB Audio'.
 4. **Activate Mic**:
 
    ```bash
-   cd catkin_ws/saw_sw/saw_sw_base/scripts
+   cd catkin_ws/src/saw_sw/saw_sw_base/scripts
    ```
 Then, launch the following code at address of `catkin_ws/saw_sw/saw_sw_base/scripts`  
    
