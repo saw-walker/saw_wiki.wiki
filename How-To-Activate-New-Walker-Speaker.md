@@ -76,4 +76,3 @@ Or
    ``` 
 User: `pi` and Pass: `admin`.
 
-5.
