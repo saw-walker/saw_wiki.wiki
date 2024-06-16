@@ -55,7 +55,7 @@ Then, launch the following code at address of `catkin_ws/src/saw_sw/saw_sw_base/
 4. **Volume Control**: write the following code in Raspberry Pi Terminal:
 
    ```bash
-   Alsamaster
+   Alsamixer
    ``` 
 
 
