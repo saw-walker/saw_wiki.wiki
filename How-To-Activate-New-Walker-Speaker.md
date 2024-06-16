@@ -28,8 +28,9 @@ Then, play a sound by launching the following code in the Raspberry PI Terminal:
    rostopic pub /say std_msgs/String "data: 'This is a Speaker Test'"
    ```
 
+# Tips and Tricks
 
-3. **Activate Speaker**: Activate the speaker, launching the following command at Rasberry PI terminal:
+1. **Activate Speaker**: Activate the speaker, launching the following command at Rasberry PI terminal:
    ```bash
    rosrun saw_sw_base speaker_node2.py
    ```
