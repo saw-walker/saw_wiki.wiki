@@ -54,7 +54,7 @@ Then, launch the following code at address of `catkin_ws/src/saw_sw/saw_sw_base/
 4. **Access to Raspberry Pi Folder**: Open the folders and there is two options:
 
   ```bash
-  sftp
+  sftp://
   ``` 
 
 
