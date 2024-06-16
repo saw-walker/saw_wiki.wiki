@@ -60,6 +60,6 @@ Or
    ```bash
   ssh: //192.168.4.2/
    ``` 
-
+User: `pi` and Pass: `admin`.
 
 5.
