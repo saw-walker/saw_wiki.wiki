@@ -11,7 +11,7 @@ Initially, make sure the speaker USB is connected to the Raspberry Pi.
 Then, Navigate to 'System Options', select 'S2 Audio', and select 'USB Audio'.
 
 
-2. **Test Speaker**: Initially launch the 'roscore' in Raspberry Pi Terminal and then activate the speaker node by launching the following node at the Raspberry Pi terminal:
+2. **Test Speaker**: Initially launch the `roscore` in Raspberry Pi Terminal and then activate the speaker node by launching the following node at the Raspberry Pi terminal:
 
    ```bash
    rosrun saw_sw_base speaker_node.py
