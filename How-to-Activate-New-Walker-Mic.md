@@ -1,5 +1,3 @@
-Here's the revised guide with corrections for clarity and consistency:
-
 # Activating the New Walker Speaker
 
 Initially, make sure the speaker USB is connected to the Raspberry Pi. (All commands are executed in the Raspberry Pi Terminal)
