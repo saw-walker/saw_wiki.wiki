@@ -56,6 +56,10 @@ Then, launch the following code at address of `catkin_ws/src/saw_sw/saw_sw_base/
   ```bash
   sftp://192.168.4.2/
   ``` 
+Or
+   ```bash
+  ssh: //192.168.4.2/
+   ``` 
 
 
 5.
