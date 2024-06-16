@@ -1,4 +1,4 @@
-# Activating the Walker Mic
+# Activating the New Walker Speaker
 
 Initially, make sure the microphone USB is connected to the Raspberry Pi.
 
