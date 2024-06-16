@@ -16,12 +16,18 @@ Then, Navigate to 'System Options', select 'S2 Audio', and select 'USB Audio'.
    rosrun saw_sw_base speaker_node.py
    ```
 
-3. **Activate Chat GPT**:
+3. **Run Speaker**: 
+ 
+   ```bash
+   rosrun saw_sw_base speaker_node2.py
+   ```
+
+4. **Activate Chat GPT**:
    ```bash
    python3 catkin_ws/src/saw_sw/saw_sw_base/scripts/gpt_node.py
    ```
 
-4. **Activate Mic**:
+5. **Activate Mic**:
 
    ```bash
    cd catkin_ws/src/saw_sw/saw_sw_base/scripts
