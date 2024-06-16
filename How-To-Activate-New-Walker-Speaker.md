@@ -25,7 +25,7 @@ Then, Navigate to 'System Options', select 'S2 Audio', and select 'USB Audio'.
 
 Then, play a sound by launching the following code in the Raspberry PI Terminal:
    ```bash
-   rostopic pub /say std_msgs/String "data: 'Hello'"
+   rostopic pub /say std_msgs/String "data: 'This is a Speaker Test'"
    ```
 
 
