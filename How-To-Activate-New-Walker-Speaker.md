@@ -51,3 +51,18 @@ Then, launch the following code at address of `catkin_ws/src/saw_sw/saw_sw_base/
    ```bash
    aplay notification.mp3
    ``` 
+4. **Access to Raspberry Pi Folder**: Open the folders and there is two options:
+
+   ```bash
+  sftp://192.168.4.2/
+   ``` 
+Or
+   ```bash
+  ssh://192.168.4.2/
+   ``` 
+Then,
+
+user: pi
+Pass: admin
+
+5.
