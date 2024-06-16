@@ -1,78 +1,76 @@
 # Activating the New Walker Speaker
 
-Initially, make sure the speaker USB is connected to the Raspberry Pi.
+First, ensure the speaker USB is connected to the Raspberry Pi.
 
 # Steps
-1. **Modify the Raspberry Pi Configuration:** Check that the 'USB Audio' is the main Raspberry PI Speaker Output, launching the following code in the Raspberry Pi terminal:
+1. **Modify the Raspberry Pi Configuration:** Verify that 'USB Audio' is the main Raspberry Pi speaker output by launching the following command in the Raspberry Pi terminal:
 
    ```bash
    sudo raspi-config
    ```
-Then, Navigate to 'System Options', select 'S2 Audio', and select 'USB Audio'.
+   Then navigate to 'System Options', select 'S2 Audio', and choose 'USB Audio'.
 
+2. **Test the Speaker:**
+   - Start by launching `roscore` in the Raspberry Pi terminal:
 
-2. **Test Speaker**: Initially launch the `roscore` in Raspberry Pi Terminal:
-  
-   ```bash
-   roscore
-   ```
+     ```bash
+     roscore
+     ```
 
- Then activate the speaker node by launching the following node at the Raspberry Pi terminal:
+   - Next, activate the speaker node by launching the following node in the Raspberry Pi terminal:
 
-   ```bash
-   rosrun saw_sw_base speaker_node.py
-   ```
+     ```bash
+     rosrun saw_sw_base speaker_node.py
+     ```
 
-Then, play a sound by launching the following code in the Raspberry PI Terminal:
-   ```bash
-   rostopic pub /say std_msgs/String "data: 'This is a Speaker Test'"
-   ```
+   - Finally, play a sound by executing the following command in the Raspberry Pi terminal:
+
+     ```bash
+     rostopic pub /say std_msgs/String "data: 'This is a Speaker Test'"
+     ```
 
 # Tips and Tricks
 
-1. **Connected USB to Raspberry PI **: In order to recognize which USBs are connected to Raspberry PI, launch the following command at the Rasberry PI terminal:
+1. **Connected USB Devices:** To identify which USB devices are connected to the Raspberry Pi, use the following command in the Raspberry Pi terminal:
+
    ```bash
    lsusb
    ```
-2. **Kernel Messages**: In order to monitor the messages from Linux Kernel and drivers, launch the following command in Raspberry Pi Terminal:
+
+2. **Kernel Messages:** To monitor messages from the Linux kernel and drivers, run the following command in the Raspberry Pi terminal:
+
    ```bash
    dmesg
-   ``` 
-3. **Noise Test**: Navigate to the following address by launching the following code:
+   ```
 
+3. **Noise Test:** Navigate to the desired directory and play a sound:
 
    ```bash
    cd catkin_ws/src/saw_sw/saw_sw_base/scripts/utils
-   ```  
-
-Then, launch the following code at address of `catkin_ws/src/saw_sw/saw_sw_base/scripts/utils` of Raspberry Pi Terminal:
-
-
-   ```bash
    aplay notification.mp3
-   ``` 
+   ```
 
-4. **Volume Control**: write the following code in Raspberry Pi Terminal:
+4. **Volume Control:** Adjust the volume using the following command in the Raspberry Pi terminal:
 
    ```bash
    alsamixer
-   ``` 
+   ```
 
-5. **List of Playback Hardware Device**:
+5. **List of Playback Hardware Devices:**
 
-  ```bash
-  aplay -l
-  ``` 
-
-
-6. **Access to Raspberry Pi Folder**: Open the folders and there is two options:
-
-  ```bash
-  sftp://192.168.4.2/
-  ``` 
-Or
    ```bash
-  ssh: //192.168.4.2/
-   ``` 
-User: `pi` and Pass: `admin`.
+   aplay -l
+   ```
+
+6. **Access to Raspberry Pi Folder:** Open the folders using one of the following options:
+
+   ```bash
+   sftp://192.168.4.2/
+   ```
+   Or
+   ```bash
+   ssh://192.168.4.2/
+   ```
+   User: `pi`  
+   Pass: `admin`
 
