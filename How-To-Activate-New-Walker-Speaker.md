@@ -34,21 +34,15 @@ Then, play a sound by launching the following code in the Raspberry PI Terminal:
    ```bash
    lsusb
    ```
-
-4. **Activate Chat GPT**: Navigate to the specified directory at the Raspberry Pi terminal:
+2. **Kernel Messages**: In order to monitor the messages from Linux Kernel and drivers, launch the following command in Raspberry Pi Terminal:
    ```bash
-   ~catkin_ws/src/saw_sw/saw_sw_base/scripts
-   ```
-   Then run the following command to activate Chat GPT:
+   dmesg
+   ``` 
+3. **Noise Test**: Navigate to the following address :
    ```bash
-   python3 gpt_node.py
-   ```
-
-5. **Activate Microphone**: Navigate to the specified directory at the Raspberry Pi terminal:
+   catkin_ws/src/saw_sw_/saw_s_base/scripts/utils
+   ``` 
+Then, launch the following code:
    ```bash
-   ~catkin_ws/src/speaker_test/scripts
-   ```
-   Then run the following command to activate Chat GPT:
-   ```bash
-   python3 mic3.py
-   ```
+   aplay notification.mp3
+   ``` 
