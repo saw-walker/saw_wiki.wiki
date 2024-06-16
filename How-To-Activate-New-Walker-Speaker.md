@@ -11,9 +11,14 @@ Initially, make sure the speaker USB is connected to the Raspberry Pi.
 Then, Navigate to 'System Options', select 'S2 Audio', and select 'USB Audio'.
 
 
-2. **Full Launch**: This will launch all the sensors and actuators of the smart walker, except for the camera. This can be done by running the following command at the Raspberry Pi terminal:
+2. **Test Speaker**: Initially launch the 'roscore' in Raspberry Pi Terminal and then activate the speaker node by launching the following node at the Raspberry Pi terminal:
+
    ```bash
-   ros-full
+   rosrun saw_sw_base speaker_node.py
+   ```
+Then, play a sound by launching the following code in the Raspberry PI Terminal:
+   ```bash
+   rostopic pub /say std_msgs/String "data: 'Hello'"
    ```
 
 
