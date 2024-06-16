@@ -58,9 +58,14 @@ Then, launch the following code at address of `catkin_ws/src/saw_sw/saw_sw_base/
    alsamixer
    ``` 
 
+5. **List of Playback Hardware Device**:
+
+  ```bash
+  aplay -l
+  ``` 
 
 
-5. **Access to Raspberry Pi Folder**: Open the folders and there is two options:
+6. **Access to Raspberry Pi Folder**: Open the folders and there is two options:
 
   ```bash
   sftp://192.168.4.2/
