@@ -30,9 +30,9 @@ Then, play a sound by launching the following code in the Raspberry PI Terminal:
 
 # Tips and Tricks
 
-1. **Activate Speaker**: Activate the speaker, launching the following command at Rasberry PI terminal:
+1. **Connected USB to Raspberry PI **: In order to recognize which USBs are connected to Raspberry PI, launch the following command at the Rasberry PI terminal:
    ```bash
-   rosrun saw_sw_base speaker_node2.py
+   lsusb
    ```
 
 4. **Activate Chat GPT**: Navigate to the specified directory at the Raspberry Pi terminal:
