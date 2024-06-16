@@ -42,10 +42,10 @@ Then, play a sound by launching the following code in the Raspberry PI Terminal:
 
 
    ```bash
-   cd catkin_ws/src/saw_sw_/saw_s_base/scripts/utils
+   cd catkin_ws/src/saw_sw/saw_s_base/scripts/utils
    ```  
 
-Then, launch the following code at address of `catkin_ws/src/saw_sw_/saw_s_base/scripts/utils` of Raspberry Pi Terminal:
+Then, launch the following code at address of `catkin_ws/src/saw_sw/saw_s_base/scripts/utils` of Raspberry Pi Terminal:
 
 
    ```bash
