@@ -51,7 +51,16 @@ Then, launch the following code at address of `catkin_ws/src/saw_sw/saw_sw_base/
    ```bash
    aplay notification.mp3
    ``` 
-4. **Access to Raspberry Pi Folder**: Open the folders and there is two options:
+
+4. **Volume Control**: write the following code in Raspberry Pi Terminal:
+
+   ```bash
+   Alsamaster
+   ``` 
+
+
+
+5. **Access to Raspberry Pi Folder**: Open the folders and there is two options:
 
   ```bash
   sftp://192.168.4.2/
