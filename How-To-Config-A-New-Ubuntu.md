@@ -21,6 +21,11 @@ Host github.com
   Port 443
   User git
    ```
+Then, source bashrc by:
+   ```bash
+   source .bashrc
+   ```
+
 
 2. **Github**: Go to github >>-- login >>-- setting >>-- SSH and GPG Keys >>-- New SSH Key:
 Title: SSH Key Personal Laptop
