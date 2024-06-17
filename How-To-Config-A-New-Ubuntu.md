@@ -1,6 +1,6 @@
 # Config A New Ubuntu
 
-Initially, install the ubuntu according to the instructions. Then follow the following steps.
+Initially, install the Ubuntu according to the instructions. Then follow the following steps.
 
 # Steps
 
@@ -8,6 +8,13 @@ Initially, install the ubuntu according to the instructions. Then follow the fol
 
    ```bash
    sudo nano .ssh/config
+   ```
+Then, type the following code in the opened window:
+   ```bash
+Host pi
+   Hostname 192.168.4.2
+   Port 22
+   User pi
    ```
 
 2. **Run Speaker (Node 1):**
