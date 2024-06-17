@@ -31,3 +31,17 @@ Key:
    ```bash
    ssh-keygen -t ed25519 -C "sarajchi@gmail.com"
    ```
+Then, type it in a your laptop terminal and press enter.
+
+Then, in response type: 
+
+   ```bash
+/home/Mohammad/.ssh/id_personal
+   ```
+
+Then, type:
+
+   ```bash
+cat .ssh/id_personal
+   ```
+
