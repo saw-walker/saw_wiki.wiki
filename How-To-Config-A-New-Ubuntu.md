@@ -68,4 +68,37 @@ sudo apt install python3-rosdep
 rosdep update
    ```
 
+5. **clone repository**:
+ ```bash
+mkdir -p catkin_ws/src
+   ```
+Then,
+ ```bash
+cd catkin_ws
+   ```
+Then,
+ ```bash
+catkin_make
+   ```
+Then,
+ ```bash
+cd 
+   ```
+Then,
+ ```bash
+nano .bashrc
+   ```
+and then, source:
+ ```bash
+source /home/Mohammad/catkin_ws/devel/setup.bash
+   ```
+Then, source bashrc.
 
+Then, 
+ ```bash
+cd catkin_ws/src/
+   ```
+Then,
+ ```bash
+git clone git@github.com:saw-walker/saw_sw.git
+   ```
