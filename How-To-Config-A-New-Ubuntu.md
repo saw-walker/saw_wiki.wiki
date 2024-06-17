@@ -29,5 +29,5 @@ Key:
 3. **Key**: search on google: `Generating a new SSH Key and adding it to the ssh-agent`, Then copy the following:
 
    ```bash
-   
+   ssh-keygen -t ed25519 -C "sarajchi@gmail.com"
    ```
