@@ -15,6 +15,11 @@ Host pi
    Hostname 192.168.4.2
    Port 22
    User pi
+
+Host github.com
+  Hostname ssh.github.com
+  Port 443
+  User git
    ```
 
 2. **Run Speaker (Node 1):**
