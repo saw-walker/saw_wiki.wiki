@@ -64,6 +64,8 @@ sudo apt install ros-noetic-desktop-full
 sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential
 
 sudo apt install python3-rosdep
+
+rosdep update
    ```
 
 
