@@ -22,8 +22,12 @@ Host github.com
   User git
    ```
 
-2. **Run Speaker (Node 1):**
+2. **Github**: Go to github >>-- login >>-- setting >>-- SSH and GPG Keys >>-- New SSH Key:
+Title: SSH Key Personal Laptop
+Key:
+
+3. **Key**: search on google: `Generating a new SSH Key and adding it to the ssh-agent`, Then copy the following:
 
    ```bash
-   rosrun saw_sw_base speaker_node.py
+   
    ```
