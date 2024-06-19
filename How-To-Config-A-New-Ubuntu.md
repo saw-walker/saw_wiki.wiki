@@ -133,5 +133,5 @@ First, install Ubuntu according to the official instructions. Then, follow the s
 6. **Enable Communicate with ROS_Master**: To enable your laptop ROS to communicate with Raspberry PI as ROS Master in your Laptop Terminal, modify bashrc as: 
 
     ```bash
-nano  
+     nano  
     ```
