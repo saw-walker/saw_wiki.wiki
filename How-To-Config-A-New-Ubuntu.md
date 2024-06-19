@@ -130,13 +130,14 @@ First, install Ubuntu according to the official instructions. Then, follow the s
    git clone git@github.com:saw-walker/saw_sw.git
    ```
 
-6. **Enable Communicate with ROS_Master**: To enable your laptop ROS to communicate with Raspberry PI as ROS Master in your Laptop Terminal, modify bashrc as: 
+6. **Enable Communicate with ROS_Master**: To enable your laptop ROS to communicate with Raspberry PI as ROS Master in your Laptop Terminal, modify 
+     bashrc as: 
 
     ```bash
     nano .bashrc  
     ```
 
-and add the following to the end of my bashrc:
+    and add the following to the end of my bashrc:
 
     ```bash
      export 
