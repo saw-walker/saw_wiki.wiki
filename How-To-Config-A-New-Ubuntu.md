@@ -140,7 +140,13 @@ First, install Ubuntu according to the official instructions. Then, follow the s
     and add the following to the end of my bashrc:
 
     ```bash
-     export 
+     export ROS_Master_URI=http://raspberrypi:11311/
+    ```
+    
+    then, source bashrc:
+ 
+    ```bash
+    source .bashrc 
     ```
 
 
