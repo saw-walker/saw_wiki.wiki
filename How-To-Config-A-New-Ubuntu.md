@@ -75,7 +75,7 @@ First, install Ubuntu according to the official instructions. Then, follow the s
    rosdep update
    ```
 
-5. **Clone Repository:**
+5. **Clone Repository:** [Session_13]
    Create a workspace directory:
 
    ```bash
@@ -131,7 +131,7 @@ First, install Ubuntu according to the official instructions. Then, follow the s
    ```
 
 
-6. **Add Host to Laptop ROS and Raspberry Pi:**
+6. **Add Host to Laptop ROS and Raspberry Pi:** [Session_14]
 
 To add the Raspberry Pi host to ROS on your laptop, follow these steps:
 
@@ -169,7 +169,7 @@ Next, repeat the process on the Raspberry Pi to add the laptop host to ROS:
 
 
     **7. Enable Communicate with ROS_Master**: To enable your laptop ROS to communicate with Raspberry PI as ROS Master in 
-    your Laptop Terminal, modify bashrc as: 
+    your Laptop Terminal, modify bashrc as: [Session_14] 
 
     ```bash
     nano .bashrc  
