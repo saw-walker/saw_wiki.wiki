@@ -151,7 +151,7 @@ First, install Ubuntu according to the official instructions. Then, follow the s
   
 
 
-**7. Add Host to Laptop ROS and Raspberry Pi and Vice Versa:**
+**7. Add Host to Laptop ROS and Raspberry Pi:**
 
 To add the Raspberry Pi host to ROS on your laptop, follow these steps:
 
