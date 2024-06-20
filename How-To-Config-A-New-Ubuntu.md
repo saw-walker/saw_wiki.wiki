@@ -130,28 +130,8 @@ First, install Ubuntu according to the official instructions. Then, follow the s
    git clone git@github.com:saw-walker/saw_sw.git
    ```
 
-6. **Enable Communicate with ROS_Master**: To enable your laptop ROS to communicate with Raspberry PI as ROS Master in your Laptop Terminal, modify 
-     bashrc as: 
 
-    ```bash
-    nano .bashrc  
-    ```
-
-    and add the following to the end of my bashrc:
-
-    ```bash
-     export ROS_Master_URI=http://raspberrypi:11311/
-    ```
-    
-    then, source bashrc:
- 
-    ```bash
-    source .bashrc 
-    ```
-  
-
-
-**7. Add Host to Laptop ROS and Raspberry Pi:**
+6. **Add Host to Laptop ROS and Raspberry Pi:**
 
 To add the Raspberry Pi host to ROS on your laptop, follow these steps:
 
@@ -188,7 +168,24 @@ Next, repeat the process on the Raspberry Pi to add the laptop host to ROS:
 3. Save and close the file (press `Ctrl+O`, then `Enter`, and `Ctrl+X`).
 
 
+7. **Enable Communicate with ROS_Master**: To enable your laptop ROS to communicate with Raspberry PI as ROS Master in your Laptop Terminal, modify 
+     bashrc as: 
 
+    ```bash
+    nano .bashrc  
+    ```
+
+    and add the following to the end of my bashrc:
+
+    ```bash
+     export ROS_Master_URI=http://raspberrypi:11311/
+    ```
+    
+    then, source bashrc:
+ 
+    ```bash
+    source .bashrc 
+    ```
      
 
 
