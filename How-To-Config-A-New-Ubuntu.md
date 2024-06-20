@@ -168,7 +168,7 @@ Next, repeat the process on the Raspberry Pi to add the laptop host to ROS:
 3. Save and close the file (press `Ctrl+O`, then `Enter`, and `Ctrl+X`).
 
 
-     **7. Enable Communicate with ROS_Master**: To enable your laptop ROS to communicate with Raspberry PI as ROS Master in 
+    **7. Enable Communicate with ROS_Master**: To enable your laptop ROS to communicate with Raspberry PI as ROS Master in 
     your Laptop Terminal, modify bashrc as: 
 
     ```bash
