@@ -148,5 +148,47 @@ First, install Ubuntu according to the official instructions. Then, follow the s
     ```bash
     source .bashrc 
     ```
+  
+
+
+**7. Add Host to Laptop ROS and Raspberry Pi and Vice Versa:**
+
+To add the Raspberry Pi host to ROS on your laptop, follow these steps:
+
+1. Open the hosts file on your laptop by running the following command in the terminal:
+
+    ```bash
+    sudo nano /etc/hosts
+    ```
+
+2. Add the following lines to the file to define the IP addresses and hostnames:
+
+    ```bash
+    192.168.4.2   raspberrypi
+    192.168.4.3   Mohammad
+    ```
+
+3. Save and close the file (press `Ctrl+O`, then `Enter`, and `Ctrl+X`).
+
+Next, repeat the process on the Raspberry Pi to add the laptop host to ROS:
+
+1. Open the hosts file on your Raspberry Pi by running the following command in the terminal:
+
+    ```bash
+    sudo nano /etc/hosts
+    ```
+
+2. Add the same IP addresses and hostnames to the file:
+
+    ```bash
+    192.168.4.2   raspberrypi
+    192.168.4.3   Mohammad
+    ```
+
+3. Save and close the file (press `Ctrl+O`, then `Enter`, and `Ctrl+X`).
+
+
+
+     
 
 
