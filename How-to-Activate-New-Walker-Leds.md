@@ -16,7 +16,7 @@ All commands are executed in the Raspberry Pi Terminal.
    cd catkin_ws
    ```
 
-   Launch the following command in the Raspberry Pi terminal:
+   Launch the following command in the /catkin_ws:
 
    ```bash
    rosrun saw_sw_base esp32_cmndr_node.py
