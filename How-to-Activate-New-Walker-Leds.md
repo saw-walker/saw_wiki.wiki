@@ -1,11 +1,23 @@
 # Activating the New Walker Speaker
 
-Initially, make sure the speaker USB is connected to the Raspberry Pi. (All commands are executed in the Raspberry Pi Terminal)
+All commands are executed in the Raspberry Pi Terminal.
 
 # Steps
 
-1. **Test Mic:** Launch the following command in the Raspberry Pi terminal:
+1. **Activate ROS:** Launch the following command in the Raspberry Pi terminal:
 
    ```bash
-   test-mic
+   roscore
+   ```
+
+2. **Activate Led Node:** Navigate to the following address: 
+
+   ```bash
+   cd catkin_ws
+   ```
+
+   Launch the following command in the Raspberry Pi terminal:
+
+   ```bash
+   cd catkin_ws
    ```
