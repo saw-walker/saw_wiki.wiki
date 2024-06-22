@@ -27,3 +27,7 @@ All commands are executed in the Raspberry Pi Terminal.
    ```bash
    rostopic pub /lights saw_sw_msgs/Lights "{side: 'left', red: 0, green: 250, blue: 0, brightness: 200}" 
    ```
+   or to turn on both leds
+   ```bash
+   rostopic pub /lights saw_sw_msgs/Lights "{side: 'both', red: 0, green: 250, blue: 0, brightness: 200}" 
+   ```
