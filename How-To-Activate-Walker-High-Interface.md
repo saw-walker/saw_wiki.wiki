@@ -89,5 +89,11 @@ At this interface level, the walker begins to interact with the user, offering f
        self.randomise_activities = rospy.get_param('randomise_activites', False)
        ```    
        
+       Once it pauses between two Modes, you can kill and stop it; otherwise, it will freeze. 
+
+       To change the name of the user, modify line 30 and change 'Mohammad' to the name of the user :
     
+       ```bash
+       self.user_name = rospy.get_param('user_name', 'Mohammad')
+       ```     
         
