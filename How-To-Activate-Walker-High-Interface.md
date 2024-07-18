@@ -1,3 +1,5 @@
+Training: #Session_16 
+
 At this interface level, the walker begins to interact with the user, offering feedback on their daily living activities. 
 
 # Start ROS Modules
