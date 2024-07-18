@@ -41,6 +41,10 @@ At this interface level, the walker begins to interact with the user, offering f
       npm start
       ```       
 
-    * **Single N:** You can also run single nodes with specific behaviors or programs. For instance, a ros node that asks for user preferences regarding the feedback channels can be executed as follows:
+    * **Single Node:** You can also run single nodes with specific behaviours or programs. For instance, a ros node that asks for user preferences regarding the feedback channels can be executed as follows:
 
       `rosrun saw_sw_behaviors adl_study.py`
+
+
+      Then, 
+
