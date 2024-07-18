@@ -85,7 +85,7 @@ At this interface level, the walker begins to interact with the user, offering f
       
       To start the next mode, e.g., `reminder` mode.
       
-      To modify the `Mode`, edit the file named "saw_sw_behaviors" to change the lines 31 and 32 associated with:
+      To modify the `Mode`, edit the file named "adl_study.py" to change the lines 31 and 32 associated with:
 
        ```python
        self.inner_activities = rospy.get_param('inner_activities',['guidance','reminder', 'sit to stand', 'stand to sit', 'walk'])
