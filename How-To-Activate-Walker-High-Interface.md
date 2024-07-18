@@ -46,5 +46,17 @@ At this interface level, the walker begins to interact with the user, offering f
       `rosrun saw_sw_behaviors adl_study.py`
 
 
-      Then, 
+      Then, in another Raspberry Pi Terminal launch:
+      
+      Either for Hgih Interface: 
 
+      ```bash
+      rosservice call /adl_study/set_interaction_mode "data: 'High'"
+      ```
+     
+      Or for Low Interface: 
+      
+      ```bash
+      rosservice call /adl_study/set_interaction_mode "data: 'Low'"
+      ```
+      
