@@ -76,3 +76,18 @@ At this interface level, the walker begins to interact with the user, offering f
       
       To start the next Mode, e.g. `reminder` Mode.
       
+      To modify the `Mode`, it should modify the file named "saw_sw_behaviors", to modify the lines 31 and 32 associated to:
+
+       ```bash
+       self.inner_activities = rospy.get_param('inner_activites',['guidance','reminder', 'sit to stand', 'stand to sit', 
+       'walk'])
+       ```
+        
+       Or, change the `False` to `True` in the following:
+ 
+       ```bash
+       self.randomise_activities = rospy.get_param('randomise_activites', False)
+       ```    
+       
+    
+        
