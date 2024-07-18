@@ -60,3 +60,19 @@ At this interface level, the walker begins to interact with the user, offering f
       rosservice call /adl_study/set_interaction_mode "data: 'Low'"
       ```
       
+      Then, in the next line of Raspberry PI launch:
+      
+      ```bash
+      rosservice call /adl_study/set_activity_state "data: 'start'"
+      ```  
+
+      For `Guidance` Mode, use 1 for left, 2 forward, 3 for right, and 0 for stop.
+      
+      Once one mode is stopped, launch the following command:
+      
+      ```bash
+      rosservice call /adl_study/set_activity_state "data: 'start'"
+      ```  
+      
+      To start the next Mode, e.g. `reminder` Mode.
+      
