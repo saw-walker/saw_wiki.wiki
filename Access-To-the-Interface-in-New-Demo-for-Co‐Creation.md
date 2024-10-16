@@ -18,25 +18,28 @@ Check the running Docker containers by using this command:
    sudo docker container ls
    ```
 
-   Then navigate to the following:
+3. **Navigate to `saw_sw` Directory:** 
 
    ```bash
    cd saw_sw
    ```
 
-   Then launch the following code:
+4. **View Docker Compose File:** 
+You can view the contents of the docker-compose.yml file by running:
 
    ```bash
    cat docker-compose.yml
    ```
 
-   Then launch the following code to update the inerface:
+5. **Update the Interface:** 
+To update the interface, pull the latest changes from Docker by running:
 
    ```bash
    sudo docker compose pull
    ```
 
-   Then run the interface:
+6. **Run the Interface:** 
+Start the interface in detached mode with:
 
    ```bash
    sudo docker compose up -d
