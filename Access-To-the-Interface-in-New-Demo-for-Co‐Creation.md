@@ -9,13 +9,11 @@ Type the IP Address of `192.168.4.10` in the Browser to go to the Interface page
    ```bash
    cd docker
    ```
-   
-
-
-2. **Activate Led Node:** Navigate to the following address: 
+ 
+2. **Monitor Docker:** In the navigated address at docker, launch the following code: 
 
    ```bash
-   cd catkin_ws
+   sudo docker container ls
    ```
 
    Launch the following command in the /catkin_ws:
