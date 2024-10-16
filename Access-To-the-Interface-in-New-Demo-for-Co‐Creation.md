@@ -2,13 +2,15 @@
 
 Type the IP Address of `192.168.4.10` in the Browser to go to the Interface page in your machine. 
 
-# Steps
+# Docker
 
-1. **Activate ROS:** Launch the following command in the Raspberry Pi terminal:
+1. **Access Docker:** Launch the following command in the Raspberry Pi terminal:
 
    ```bash
-   roscore
+   cd docker
    ```
+   
+
 
 2. **Activate Led Node:** Navigate to the following address: 
 
