@@ -2,8 +2,6 @@
 
 Type the IP Address of `192.168.4.10` in the Browser to go to the Interface page in your machine. 
 
-All commands are executed in the Raspberry Pi Terminal.
-
 # Steps
 
 1. **Activate ROS:** Launch the following command in the Raspberry Pi terminal:
