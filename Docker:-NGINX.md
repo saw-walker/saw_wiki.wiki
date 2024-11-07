@@ -2,8 +2,8 @@
 
 # Simple Hello, World!
 
-1. **Create Directory:** 
-Launch the codes in the terminal:
+1. **Create a simple HTML file:** 
+Create a directory for your project and an index.html file inside it:
 
    ```bash
    mkdir ~/nginx-hello-world
