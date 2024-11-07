@@ -17,3 +17,4 @@ Create a Dockerfile in the same directory:
    ```bash
    nano Dockerfile
    ```
+Then, Add the following lines to the `Dockerfile`:
