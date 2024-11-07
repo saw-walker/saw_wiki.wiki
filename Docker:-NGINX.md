@@ -14,7 +14,7 @@ Add an index.html file inside it without image:
    echo '<!DOCTYPE html><html><head><title>Hello World</title></head><body><h1>Hello, World!</h1><p>Hi Docker / NGINX ....</p></body></html>' > index.html
    ```
 
-with image:
+OR with image:
 
    ```bash
    echo '<!DOCTYPE html><html><head><title>Hello World</title></head><body><h1>Hello, World!</h1><p>Hi Docker....</p><img src="image.jpg" alt="Sample Image"></body></html>' > index.html
