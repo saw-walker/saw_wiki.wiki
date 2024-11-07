@@ -36,6 +36,15 @@ Then, Add the following lines to the `Dockerfile`:
    COPY index.html /usr/share/nginx/html/index.html
    ```
 
+If there is an image:
+
+   ```bash
+   FROM nginx:latest
+   COPY index.html /usr/share/nginx/html/index.html
+   COPY image.jpg /usr/share/nginx/html/image.jpg
+   ```
+
+
 3. **Build the Docker image:** 
 Run this command in the terminal to build the Docker image:
 
