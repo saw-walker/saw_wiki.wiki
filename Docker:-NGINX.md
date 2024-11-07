@@ -9,11 +9,19 @@ Create a directory for the project: and an index.html file inside it:
    mkdir ~/nginx-hello-world
    cd ~/nginx-hello-world
    ```
-Add an index.html file inside it:
+Add an index.html file inside it without image:
    ```bash
    echo '<!DOCTYPE html><html><head><title>Hello World</title></head><body><h1>Hello, World!</h1><p>Hi Docker / NGINX ....</p></body></html>' > index.html
    ```
 
+with image:
+
+   ```bash
+   echo '<!DOCTYPE html><html><head><title>Hello World</title></head><body><h1>Hello, World!</h1><p>Hi Docker....</p><img src="image.jpg" alt="Sample Image"></body></html>' > index.html
+
+   ```
+
+`image.jpg` is already saved in the directory of `~/nginx-hello-world`
 
 2. **Create a Dockerfile::** 
 Create a Dockerfile in the same directory:
