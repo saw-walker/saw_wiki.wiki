@@ -30,3 +30,10 @@ Run this command in the terminal to build the Docker image:
    ```bash
    sudo docker build -t nginx-hello-world .
    ```
+
+4. **Run the Docker container:** 
+Start the container using:
+
+   ```bash
+   sudo docker run -d -p 8080:80 --name hello-world-container nginx-hello-world
+   ```
