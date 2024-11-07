@@ -44,3 +44,20 @@ Start the interface in detached mode with:
    ```bash
    sudo docker compose up -d
    ```
+
+7. **NGINX:**  (`https://youtu.be/bi3D7F8owJI`)
+Start the NGINX container with:
+
+   ```bash
+   sudo docker container run -p 80:80 nginx
+   ```
+Then, run the browser and check the address: `localhost`
+
+If you want to have another container with NGINX:
+   ```bash
+   sudo docker container run -name Mohammad-nginx -d -p 81:80 nginx
+   ```
+Then, run the browser and check the address:`localhost:81`
+
+
+
