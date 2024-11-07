@@ -18,3 +18,8 @@ Create a Dockerfile in the same directory:
    nano Dockerfile
    ```
 Then, Add the following lines to the `Dockerfile`:
+
+   ```bash
+   FROM nginx:latest
+   COPY index.html /usr/share/nginx/html/index.html
+   ```
