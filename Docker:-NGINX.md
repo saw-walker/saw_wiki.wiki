@@ -1,12 +1,12 @@
 # Docker NGINX 
 
-Type the IP address 192.168.4.10 into the browser to access the interface page on your machine. 
+# Simple Hello, World!
 
-# Docker
-
-1. **Access Docker:** 
-Navigate to the Docker directory on your Raspberry Pi by typing the following command:
+1. **Create Directory:** 
+Launch the codes in the terminal:
 
    ```bash
-   cd docker
+   mkdir ~/nginx-hello-world
+   cd ~/nginx-hello-world
+   echo '<!DOCTYPE html><html><head><title>Hello World</title></head><body><h1>Hello, World!</h1><p>Hi Docker....</p></body></html>' > index.html
    ```
