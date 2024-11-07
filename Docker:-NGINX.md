@@ -23,3 +23,11 @@ Then, Add the following lines to the `Dockerfile`:
    FROM nginx:latest
    COPY index.html /usr/share/nginx/html/index.html
    ```
+
+3. **Build the Docker image:** 
+Run this command in the terminal to build the Docker image:
+
+   ```bash
+   docker build -t nginx-hello-world .
+
+   ```
