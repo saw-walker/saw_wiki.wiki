@@ -45,3 +45,14 @@ Start the container using:
 5. **Access the web server:** 
 Visit `http://localhost:8080` in your web browser to see the "Hello, World!" message.
 
+6. **Check the Containers' Status:** 
+
+   ```bash
+   sudo docker status
+   ```
+Then, remove the containers you want, where `XX` is the first two numbers of the container ID: 
+
+   ```bash
+   sudo docker rm -f XX
+   ```
+
