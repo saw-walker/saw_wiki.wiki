@@ -45,9 +45,9 @@ Start the interface in detached mode with:
    sudo docker compose up -d
    ```
 
-7. **NGINX:**  
+7. **NGINX:**  (`https://youtu.be/bi3D7F8owJI`) 
 Start the NGINX container with: 
-(`https://youtu.be/bi3D7F8owJI`)
+
 
    ```bash
    sudo docker container run -p 80:80 nginx
