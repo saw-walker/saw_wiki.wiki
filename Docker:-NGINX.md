@@ -28,6 +28,5 @@ Then, Add the following lines to the `Dockerfile`:
 Run this command in the terminal to build the Docker image:
 
    ```bash
-   docker build -t nginx-hello-world .
-
+   sudo docker build -t nginx-hello-world .
    ```
